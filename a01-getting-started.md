@@ -17,3 +17,17 @@ Angular recomenda que mova a lógica de filtragem e classificação para o compo
 
 **More on Components: Filtering a List**
 ***
+
+#OnChanges apenas ocorre quando há alterações nas propriedades de input
+
+**Building Nested Components: Using a Nested Component**
+***
+
+Interactive diagrams of Rx Observables: http://rxmarbles.com
+
+**Retrieving Data Using HTTP: Observables and Reactive Extensions**
+***
+
+![Promise vs Observable](https://github.com/bjgrassi/Pluralsight/blob/master/Angular/a01-getting-started/src/assets/wiki/retrieving-data-using-http.PNG)
+
+**Retrieving Data Using HTTP: Observables and Reactive Extensions**
