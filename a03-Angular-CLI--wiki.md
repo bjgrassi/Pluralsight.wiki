@@ -52,17 +52,17 @@ EX: ng new m-app --skip-tests --prefix acme --skip-install --style scss
 
 **Generating a New Angular Application: Common App Generation Flags**
 
-https://github.com/bjgrassi/Pluralsight/blob/master/Angular/a03-angular-cli--wiki/1-Generating-a-New-Angular-Application.PNG
+![Linting](https://github.com/bjgrassi/Pluralsight/blob/master/Angular/a03-angular-cli--wiki/1-Generating-a-New-Angular-Application.PNG)
 
 `ng lint my-app --help`
 
-https://github.com/bjgrassi/Pluralsight/blob/master/Angular/a03-angular-cli--wiki/2-Generating-a-New-Angular-Application.PNG
+![Linting](https://github.com/bjgrassi/Pluralsight/blob/master/Angular/a03-angular-cli--wiki/2-Generating-a-New-Angular-Application.PNG)
 
 `ng config --help`
 
 Lint estilizou os erros para serem lidos de foma amigável
 
-https://github.com/bjgrassi/Pluralsight/blob/master/Angular/a03-angular-cli--wiki/3-Generating-a-New-Angular-Application.PNG
+![Linting](https://github.com/bjgrassi/Pluralsight/blob/master/Angular/a03-angular-cli--wiki/3-Generating-a-New-Angular-Application.PNG)
 
 `ng lint my-app --fix` corrige os erros da aplicação (teve exemplo no .ts)
 
@@ -73,7 +73,7 @@ https://github.com/bjgrassi/Pluralsight/blob/master/Angular/a03-angular-cli--wik
 
 **Generating Code from Blueprints: Blueprints**
 
-https://github.com/bjgrassi/Pluralsight/blob/master/Angular/a03-angular-cli--wiki/4-Generating-Code-from-Blueprints.PNG
+![Component Blueprints and Options](https://github.com/bjgrassi/Pluralsight/blob/master/Angular/a03-angular-cli--wiki/4-Generating-Code-from-Blueprints.PNG)
 
 **Generating Code from Blueprints: Component Blueprints and Options**
 
@@ -93,7 +93,7 @@ Se escrever `a-path` num arquivo .ts e selecionar `a-route-path-eager` pelo inte
 
 OBS: Tem que ter a extensão do começo salva no vs code
 
-https://github.com/bjgrassi/Pluralsight/blob/master/Angular/a03-angular-cli--wiki/5-Generating-Routing-Features.PNG
+![Emmet Abreviation](https://github.com/bjgrassi/Pluralsight/blob/master/Angular/a03-angular-cli--wiki/5-Generating-Routing-Features.PNG)
 
 Emmet Abreviation
 
@@ -104,7 +104,7 @@ Examples for the core fundamentals of Angular: https://angular2-first-look.azure
 **Generating Routing Features: Generating a New Module with Routing**
 ***
 
-https://github.com/bjgrassi/Pluralsight/blob/master/Angular/a03-angular-cli--wiki/6-Building-and-Serving.PNG
+![Exploring a Development Build](https://github.com/bjgrassi/Pluralsight/blob/master/Angular/a03-angular-cli--wiki/6-Building-and-Serving.PNG)
 
 `npx webpack-bundle-analyzer dist/angular-routing/stats.json` Uma página que mostra como a aplicação está organizada. Tem muito mais pra estudar sobre os **tipos de building de produção**!
 
@@ -123,16 +123,16 @@ Esconder o terminal com `Command+J` no Mac
 
 **Running Unit and End to End Tests: Executing Unit Tests**
 
-https://github.com/bjgrassi/Pluralsight/blob/master/Angular/a03-angular-cli--wiki/7-Running-Unit%20and-End-to-End%20Tests.PNG
+![Running Unit and End to End Tests](https://github.com/bjgrassi/Pluralsight/blob/master/Angular/a03-angular-cli--wiki/7-Running-Unit%20and-End-to-End%20Tests.PNG)
 
 **Running Unit and End to End Tests: CLI Testing Options**
 
-https://github.com/bjgrassi/Pluralsight/blob/master/Angular/a03-angular-cli--wiki/8-Running-Unit%20and-End-to-End%20Tests.PNG
+![Running Unit and End to End Tests](https://github.com/bjgrassi/Pluralsight/blob/master/Angular/a03-angular-cli--wiki/8-Running-Unit%20and-End-to-End%20Tests.PNG)
 
 **Running Unit and End to End Tests: Code Coverage**
 ***
 
-https://github.com/bjgrassi/Pluralsight/blob/master/Angular/a03-angular-cli--wiki/9-Tooling-Features.PNG
+![ng update](https://github.com/bjgrassi/Pluralsight/blob/master/Angular/a03-angular-cli--wiki/9-Tooling-Features.PNG)
 
 `--dryRun` é ótimo pra verificar como ficará o resultado dos diretórios sem mexer na aplicação. É recomendado usar uma nova branch ou commitar todas as edições antes de atualizar
 
@@ -142,7 +142,6 @@ https://github.com/bjgrassi/Pluralsight/blob/master/Angular/a03-angular-cli--wik
 `ng g application inside-app` Cria um projeto dentro de um projeto
 
 **Tooling Features: Workspaces**
-
 
 Inteface do Angular CLI: angularconsole.com/
 
