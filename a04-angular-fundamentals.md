@@ -1,3 +1,7 @@
+***
+# run npm server (Terminal 1) and npm start (Terminal 2)
+***
+
 _Texto:_ [jcoop.io/angular-practice-exercises/](jcoop.io/angular-practice-exercises/)
 
 _Vídeo:_ **Getting Started with Angular: Practice Exercises**
@@ -38,7 +42,7 @@ provide é o token que procura por algo no registro da injeção de dependência
 
 `npm run server` (Terminal 1)
 
-`ng serve` (Terminal 2)
+`npm start` (Terminal 2)
 
 **Communicating with the Server Using HTTP, Observables, and Rx: Preparing to Store Data on the Server**
 ***
@@ -46,3 +50,14 @@ provide é o token que procura por algo no registro da injeção de dependência
 ![Isolated vs Integrated tests](https://github.com/bjgrassi/Pluralsight/blob/master/Angular/a04-angular-fundamentals/src/assets/wiki/1-Unit-Testing-Your-Angular-Code.PNG)
 
 **Unit Testing Your Angular Code: Introduction**
+***
+
+Lazy-loading: Carregamento sob demanda; quando o usuário faz requisição.
+
+Angular tem configuração pra habilitar o carregamento de todos os módulos automaticamente:
+
+App.module:
+
+`RouterModule.forRoot(appRoutes, {preloadingStategy: PreloadAllModules})`
+
+**Taking an Angular App to Production: Optimistic Bundle Downloading**
